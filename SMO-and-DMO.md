@@ -1,1 +1,1 @@
-https://www.sqlservercentral.com/forums/topic/sql-2005-smo-dmo-lockdown
+These are used by SSMS, so probably need to stay enabled nowadays: https://www.sqlservercentral.com/forums/topic/sql-2005-smo-dmo-lockdown
