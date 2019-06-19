@@ -1,0 +1,3 @@
+From http://blogs.lessthandot.com/index.php/DataMgmt/DataDesign/identify-procedures-that-call-sql-server:
+
+When you use an undocumented stored procedure, you run the risk of not being able to upgrade your database to a new version. What’s worse… you could have broken functionality and not even know it. With undocumented stored procedures, Microsoft may not document when they decide to deprecate it, so you may not know about your broken functionality until it’s too late.
