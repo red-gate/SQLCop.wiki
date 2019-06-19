@@ -1,0 +1,1 @@
+To fix this: https://docs.microsoft.com/en-us/sql/t-sql/statements/alter-database-transact-sql-compatibility-level
