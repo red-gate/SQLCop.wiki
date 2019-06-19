@@ -52,4 +52,4 @@ Current test documentation:
 
 Outdated tests:
 
-* [[Ole automation procedures]] - these are needed for SSMS
+* [[Ole automation procedures]]
