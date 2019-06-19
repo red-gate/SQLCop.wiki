@@ -1,0 +1,1 @@
+https://www.sqlservercentral.com/forums/topic/sql-2005-smo-dmo-lockdown
