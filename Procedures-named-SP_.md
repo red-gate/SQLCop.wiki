@@ -1,0 +1,1 @@
+http://www.sqlnuggets.com/blog/do-not-prefix-stored-procedures-with-sp_/
