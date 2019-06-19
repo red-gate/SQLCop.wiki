@@ -28,6 +28,7 @@ Current test documentation:
 * [[Missing foreign key indexes]]
 * [[Missing foreign keys]]
 * [[Old backups]]
+* [[Ole automation procedures]]
 * [[Orphaned Users]]
 * [[Page life expectancy]]
 * [[Procedures named SP_]]
@@ -37,7 +38,6 @@ Current test documentation:
 * [[Procedures With SET ROWCOUNT]]
 * [[Procedures without set nocount on]]
 * [[Service Account]]
-* [[SMO and DMO]]
 * [[Table name problems]]
 * [[Tables that start with tbl]]
 * [[Tables without a primary key]]
@@ -52,4 +52,4 @@ Current test documentation:
 
 Outdated tests:
 
-* [[Ole automation procedures]]
+* [[SMO and DMO]]
