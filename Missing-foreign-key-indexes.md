@@ -1,0 +1,1 @@
+http://www.jasonstrate.com/2010/06/index-those-foreign-keys/
