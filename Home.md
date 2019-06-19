@@ -46,10 +46,10 @@ Current test documentation:
 * [[Unnamed constraints]]
 * [[User aliases]]
 * [[Varchar size problem]]
-* [[Views with order by]]
 * [[Wide tables]]
 * [[xp_cmdshell is enabled]]
 
 Outdated tests:
 
-* [[SMO and DMO]]
+* [[SMO and DMO]] - SSMS now uses these
+* [[Views with order by]] - this is only a problem on SQL 2005 / early SQL 2008
