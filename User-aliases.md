@@ -1,0 +1,1 @@
+https://www.mssqltips.com/sqlservertip/1675/security-issues-when-using-aliased-users-in-sql-server/
