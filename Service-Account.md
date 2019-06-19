@@ -1,0 +1,1 @@
+https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/configure-windows-service-accounts-and-permissions#Default_Accts
