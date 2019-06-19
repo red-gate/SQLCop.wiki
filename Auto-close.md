@@ -1,0 +1,1 @@
+See https://blogs.msdn.microsoft.com/buckwoody/2009/06/24/sql-server-best-practices-autoclose-should-be-off/
