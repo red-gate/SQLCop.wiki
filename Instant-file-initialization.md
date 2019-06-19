@@ -1,0 +1,1 @@
+http://www.bradmcgehee.com/2010/07/instant-file-initialization-speeds-sql-server/#more-1704
