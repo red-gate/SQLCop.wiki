@@ -1,0 +1,1 @@
+https://support.microsoft.com/en-gb/help/2027537/best-practice-recommendations-for-sql-server-database-backups
